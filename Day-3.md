@@ -22,3 +22,7 @@ cmd commands
 11) git checkout "hash"
 12) git branch
 
+git config --list  git config --global user.name "My github username"
+
+  git config --global user.email "My github Email"
+
