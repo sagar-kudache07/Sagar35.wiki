@@ -127,8 +127,52 @@ jobs:
   <body>
     <h1>Welcome</h1>
   </body>
-</html>
+  </html>
 
 
 ************************************
+how to host file to appache 
 
+
+1)change directory
+
+  *cd /var/www/html
+  
+  *Add an index.html file in this directory
+
+  *systemctl start apache2
+
+  *ifconfig
+
+  
+
+  *systemctl stop appache2
+
+  *service appace2 start
+
+   *service appace2 status
+ 
+   *ghyservice appace2 stop
+  
+
+/bit: contains essential command binaries.
+
+/boot: Consists of the static boot loader, kernel executable, and files required to boot the Linux OS.
+
+/dev: Contains device files to facilitate access to every hardware device attached to the system. 
+
+/etc:Local system configuration files. Configuration files for installed applications may be saved here as well.
+
+/home:Each user on the system has a sub directory here for storage.
+
+/lib:Shared library files that  are required for system boot.
+
+/mnt: Temporary mount point for regular file systems.
+
+/opt:Optional files such as third-party tools can be saved here.
+
+/root:The home directory for the root user.
+
+/sbin: This directory contains executable used for system administration (binary system files).
+
+/tmp: The operating system and many programs use this directory to store temporary files.This directory is generally cleared upon system boot and may be deleted at other times without any warning. 
