@@ -60,7 +60,7 @@ jobs:
 
 
 
-
+5)past a code in file....; 
 
 name: Super-Linter
 
@@ -87,7 +87,8 @@ jobs:
 
 
 
-***********
+6)past a code in file....; 
+
 past the code in........
 name: Super-Linter
 
@@ -113,8 +114,9 @@ jobs:
           VALIDATE_ALL_CODEBASE: true
 
 
-********
-create index html file:
+
+
+7)create index html file:
 
 <!DOCTYPE html>
 <html lang="en">
