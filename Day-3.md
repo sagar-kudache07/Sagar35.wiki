@@ -26,3 +26,21 @@ git config --list  git config --global user.name "My github username"
 
   git config --global user.email "My github Email"
 
+
+****
+swarm
+docker container run -d-name nginx-1 -p 80:80 nginx
+
+docker container 1s
+
+docker swarm init --advertise-addr=192.168.0.13
+
+docker swarm join-token
+
+SWMTKN-1-621hdy7u66x81s8nnvq45ce7hv665sdntyr5mhv6apsw7t
+
+b2tt-626ezmw641rg04hr67cgoqjk0
+
+192.168.0.13:2377
+
+ssh-keygen
