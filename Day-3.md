@@ -24,11 +24,11 @@ cmd commands
 
 git config --list  git config --global user.name "My github username"
 
-  git config --global user.email "My github Email"
+git config --global user.email "My github Email"
 
 
-****
-swarm
+*******************
+*)swarm
 docker container run -d-name nginx-1 -p 80:80 nginx
 
 docker container 1s
