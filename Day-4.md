@@ -1,0 +1,3 @@
+GitHub is a cloud-based platform that hosts Git repositories and provides tools for collaboration, version control, and project management. It supports features like pull requests, issues, and GitHub Actions for CI/CD.
+
+Docker is a platform that enables developers to package applications into containers-lightweight, portable, and self-sufficient units that include everything needed to run the application (code, runtime, libraries, etc.).
