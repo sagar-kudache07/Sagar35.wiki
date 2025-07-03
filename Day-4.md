@@ -26,10 +26,12 @@ A hypervisor (also called a Virtual Machine Monitor or VMM) is a software layer 
 
 
 ***
+1)make new file
+2)file name
+3).github/workflow/superlinter.yml
 
-.github/workflow/superlinter.yml
 
-
+4)past the code;
 
 name: Super-Linter
 
@@ -85,8 +87,8 @@ jobs:
 
 
 
-
-
+***********
+past the code in........
 name: Super-Linter
 
 on: push
@@ -111,7 +113,8 @@ jobs:
           VALIDATE_ALL_CODEBASE: true
 
 
-
+********
+create index html file:
 
 <!DOCTYPE html>
 <html lang="en">
