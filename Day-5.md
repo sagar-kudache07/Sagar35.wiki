@@ -301,3 +301,6 @@ C++
 
 3)docker node 1s
 
+4)docker service ls
+
+5)docker service ps voteapp
