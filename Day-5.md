@@ -294,7 +294,8 @@ C++
 
 Σ
 
-******************************
+**********************************
+
 1)docker network create --driver overlay vote ev72g@dinyhl
 
 2)docker network 1s
@@ -303,4 +304,63 @@ C++
 
 4)docker service ls
 
-5)docker service ps voteapp
+5)docker service ps voteapp 
+
+6)docker run --net host -ti ...............                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+
+7)docker run --name superok  -d jpetazz0/...........
+
+
+
+cat <<EOF > ngrok.yml
+authtoken: (2zOhFR8laHQQzaaxP3go8PNQH77_4t1uaMbudh3teYd2cZvNS)
+tunnels:
+  myapp:
+    proto: http
+    addr: 192.168.0.63
+EOF
+
+
+
+
+
+Day 4 After creating Swarm:
+
+docker network create --driver overlay vote 
+
+docker network ls
+
+docker node ls
+
+docker service create --network vote --name voteapp --replicas 6 -p 8080:80 docker/example-voting-app-vote
+
+
+docker service ls 
+
+docker service ps voteapp 
+
+
+
+docker run --name supergrok -d jpetazzo/supergrok 
+
+
+docker logs supergrok
+
+
+
+docker service create --name redis --network vote redis 
+
+docker service ls
+docker network create --driver overlay vote
+
+docker network 1s
+
+docker node 1s
+
+docker service create--network vote --name voteapp replicas 6 -p 8080:80 docker/example-voting-app-vote
+
+docker service 1s
+
+docker service ps voteapp
+
+
