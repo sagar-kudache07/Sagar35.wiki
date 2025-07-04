@@ -17,11 +17,11 @@
 
 5)Download a chocolatey in cmd;
 
-open link:  https://community.chocolatey.org/courses/installation/installing?method=installing-chocolatey
+open link;  https://community.chocolatey.org/courses/installation/installing?method=installing-chocolatey
 
-choose:  Basic Chocolatey Install
+choose;  Basic Chocolatey Install
 
-cope one link like dis and past in administrator cmd :@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+cope one link like dis and past in administrator cmd;@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
  
      
 
