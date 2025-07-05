@@ -11,7 +11,7 @@ Virtualization is the process of creating virtual instances of computing resourc
 A container is a lightweight, portable, and isolated environment that runs a piece of software and all its dependencies. Unlike virtual machines, containers share the host OS kernel, making them faster and more resource-efficient.
 Hypervisor
 
-A hypervisor (also called a Virtual Machine Monitor or VMM) is a software layer that enables the creation and management of virtual machines (VMS) by allocating physical resources to each VM.
+*A hypervisor (also called a Virtual Machine Monitor or VMM) is a software layer that enables the creation and management of virtual machines (VMS) by allocating physical resources to each VM.
 
 
 
