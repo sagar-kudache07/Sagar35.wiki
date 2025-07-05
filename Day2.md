@@ -1,7 +1,7 @@
-1)In DevOps, Docker is a platform that utilizes containerization to package and deploy applications. It allows developers to bundle their ap-plication code, runtime, system tools, libraries, and dependencies into a single unit called a container. 
+1) In DevOps, Docker is a platform that utilizes containerization to package and deploy applications. It allows developers to bundle their ap-plication code, runtime, system tools, libraries, and dependencies into a single unit called a container. 
 
 
-2)docker in commands;
+2) docker in commands;
 
 [nodel] (local) root@192.168.0.68-
 
