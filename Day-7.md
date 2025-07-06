@@ -21,14 +21,14 @@ Docker container images.
 🔒Private Registries
 Docker image repositories that are not public. Organizations use them to securely store
 and distribute proprietary images (e.g., Amazon ECR, GitHub Container Registry, Harbor).
-Continuous Delivery: Automatically prepares code for release to production but
+* Continuous Delivery: Automatically prepares code for release to production but
 requires manual approval.
-Continuous Deployment: Automatically releases every successful change to
+* Continuous Deployment: Automatically releases every successful change to
 production without human intervention.
 
 📤📥Pushing and Pulling Images
-Push: Upload a local Docker image to a remote registry.
-Pull: Download a Docker image from a registry to your local machine.
+* Push: Upload a local Docker image to a remote registry.
+* Pull: Download a Docker image from a registry to your local machine.
 
 ️Multi-Stage Builds
 A Dockerfile technique where multiple FROM instructions are used to create cleaner,
@@ -37,18 +37,18 @@ size and security.
 
 
 GitHub Actions Basics
-Workflows: YAML files that define automated processes (CI/CD).
-Jobs: A group of steps that run in the same environment.
-Steps: Individual tasks like checking out code, installing dependencies, or running
-tests.
-Triggers: Events that initiate workflows, like push , pull_request , or schedule .
+* Workflows: YAML files that define automated processes (CI/CD).
+* Jobs: A group of steps that run in the same environment.
+* Steps: Individual tasks like checking out code, installing dependencies, or running
+  tests.
+* Triggers: Events that initiate workflows, like push , pull_request , or schedule .
 
 
 
 Docker Deployment Methods
-Local Deployment: Running Docker containers on your development machine or on-
+* Local Deployment: Running Docker containers on your development machine or on-
 prem servers.
-Cloud Deployment: Deploying containers on cloud platforms (AWS, Azure, GCP)
+* Cloud Deployment: Deploying containers on cloud platforms (AWS, Azure, GCP)
 using services like ECS, AKS, GKE, or AppRunner.
 
 🟢🔵Blue-Green Deployment
@@ -67,8 +67,8 @@ new ones, reducing risk while keeping the system available.
 
 
 ☁️Cloud Provisioning Basics
-EC2 (Elastic Compute Cloud): A virtual server in AWS used to run applications.
-Firewall Rules: Security rules that control inbound/outbound traffic to instances.
-Ports: Communication endpoints (e.g., port 80 for HTTP, 443 for HTTPS, 22 for SSH)
+* EC2 (Elastic Compute Cloud): A virtual server in AWS used to run applications.
+* Firewall Rules: Security rules that control inbound/outbound traffic to instances.
+* Ports: Communication endpoints (e.g., port 80 for HTTP, 443 for HTTPS, 22 for SSH)
 that must be open for specific services to work.
 
