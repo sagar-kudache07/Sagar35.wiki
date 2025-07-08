@@ -3,7 +3,6 @@ Study about Security in Github
 Step 1: Creating repository with Name CodeQL and add some files 
 
  
-![8](https://github.com/user-attachments/assets/b36f8ad1-e228-44ec-9287-492e85a711b5)
 
 .github/workflows/codeql-analysis.yml
 
